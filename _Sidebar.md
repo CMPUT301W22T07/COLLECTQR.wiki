@@ -2,7 +2,7 @@
   * [How To Build](./How-To-Build)
   * [Meeting Minutes](./Meeting-Minutes)
     * [Feb 10](./Meeting-Minutes%3A-Feb-10)
-    * [Feb 11](https://github.com/CMPUT301W22T07/COLLECTQR/wiki/February-11)
+    * [Feb 11](./Meeting-Minutes%3A-Feb-11)
   * [Projects](./Projects)
     * [Project 2](./Projects%3A-Project-2)
   * [Resources](./Resources)
