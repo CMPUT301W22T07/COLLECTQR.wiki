@@ -4,16 +4,17 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 >Assignee: Ali Rafiei
 
 ***
-### Tools
+### Tools:
 [CRC Maker](https://echeung.me/crcmaker/)
 
 
-### Files
+### Files:
 [CRC-Cards.pdf](https://github.com/CMPUT301W22T07/COLLECTQR/files/8054479/CRC-Cards.pdf)
 
 [CRC-Export.txt](https://github.com/CMPUT301W22T07/COLLECTQR/files/8054480/CRC-Export.txt)
+
 ***
-### CRC Cards
+### CRC Cards:
 
 ![CRC-Cards-1](https://user-images.githubusercontent.com/62722912/153727704-f2c90b86-57eb-4743-bc23-8f87b35e9169.png)
 ![CRC-Cards-2](https://user-images.githubusercontent.com/62722912/153727708-c26de6c2-d5a1-417c-b324-bb6bb107a152.png)
