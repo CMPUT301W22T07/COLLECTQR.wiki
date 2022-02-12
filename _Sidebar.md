@@ -2,7 +2,6 @@
   * [February 10'th Meeting](./February-10'th-Meeting)
   * [How To Build](./How-To-Build)
   * [Meeting Minutes](./Meeting-Minutes)
-    * [2022 02 10](./Meeting-Minutes%3A-2022-02-10)
     * [Feb 10](./Meeting-Minutes%3A-Feb-10)
   * [Projects](./Projects)
     * [Project 2](./Projects%3A-Project-2)
