@@ -1,9 +1,9 @@
 Participants:
 
-Daryna Chernyavska
-Patrick Zijlstra
-Sachith
-Ali Rafiei
+* Daryna Chernyavska
+* Patrick Zijlstra
+* Sachith
+* Ali Rafiei
 
 Time: 3 Hours
 
