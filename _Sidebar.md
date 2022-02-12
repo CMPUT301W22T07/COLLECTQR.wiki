@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [February 10'th Meeting](./February-10'th-Meeting)
   * [How To Build](./How-To-Build)
   * [Meeting Minutes](./Meeting-Minutes)
     * [Feb 10](./Meeting-Minutes%3A-Feb-10)
