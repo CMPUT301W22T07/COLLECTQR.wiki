@@ -1,6 +1,7 @@
 #### Tools Used
 
-[Figma](figma.com)
+- [Figma](https://figma.com)
+- [Balsamiq](https://balsamiq.com)
 
 Kits used:
 [Mobile Wireframe UI Kit](https://www.figma.com/community/file/900479694578549256)
