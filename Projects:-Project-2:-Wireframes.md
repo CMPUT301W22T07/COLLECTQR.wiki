@@ -1,1 +1,1 @@
-[Balsamiq-Draft.pdf](https://github.com/CMPUT301W22T07/COLLECTQR/files/8054470/Balsamiq-Draft.pdf)
+![Balsamiq-Draft](https://user-images.githubusercontent.com/91050070/153735163-41effaa3-4719-426b-a592-0101f82a51f2.png)
