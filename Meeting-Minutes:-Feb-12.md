@@ -1,3 +1,7 @@
+### February 12
+***
+
+
 Participants:
 - Blaise Holloway
 - Daryna Chernyavska 
