@@ -3,10 +3,11 @@
   * [Meeting Minutes](./Meeting-Minutes)
     * [Feb 10](./Meeting-Minutes%3A-Feb-10)
     * [Feb 11](./Meeting-Minutes%3A-Feb-11)
+    * [Feb 12](./Meeting-Minutes%3A-Feb-12)
   * [Projects](./Projects)
     * [Project 2](./Projects%3A-Project-2)
-      * [Wireframes](./Projects%3A-Project-2%3A-Wireframes)
       * [CRC Cards](./Projects%3A-Project-2%3A-CRC-Cards)
+      * [Wireframes](./Projects%3A-Project-2%3A-Wireframes)
   * [Resources](./Resources)
     * [User Stories to GH Issues](./Resources%3A-User-Stories-to-GH-Issues)
 
