@@ -21,9 +21,9 @@ Discussion:
 * Lastly, we came up with questions to email to our TA for clarification, which were sent the following day.
 
 We assigned individuals to the following roles:
-CRC Cards: Ali
-Product Backlog, along with setting up the GitHub: Blaise, Sachith, Patrick
-UI Mockups and Storyboard Sequencing: Daryna, Blaise, Sachith, Patrick, Casper
+* CRC Cards: Ali
+* Product Backlog, along with setting up the GitHub: Blaise, Sachith, Patrick
+* UI Mockups and Storyboard Sequencing: Daryna, Blaise, Sachith, Patrick, Casper
 
 
 Takeaways:
