@@ -1,6 +1,6 @@
 #### Tools Used
 
-![Figma](figma.com)
+[Figma](figma.com)
 
 Kits used:
 [Mobile Wireframe UI Kit](https://www.figma.com/community/file/900479694578549256)
