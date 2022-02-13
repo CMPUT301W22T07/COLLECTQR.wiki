@@ -7,7 +7,14 @@ Participants:
 
 Time: 3 Hours, 30 minutes
 
-What we covered:
-The primary focus was on figuring out how we wanted to structure the UI elements for the project part 2 UI mockup, we made use of both Figma and Balsamiq to communicate our ideas.
+Goals:
+- [x] Choose what application we want to use for our UI mockup
+- [x] Discuss how we want the app to be formatted, including transitions within the app
+- [x] Assign sub-tasks within the UI design to be worked on by individual members
 
-See our prototype on [Figma](https://www.figma.com/file/4jF4Hr3x3AoNmJbxAE9JUe/Project-Part-2?node-id=0%3A1).
+Discussion:
+* The primary focus of this meeting was to get an idea of how we wanted the app to look, including how UI elements would be placed on each activity, what activities we need (such as a intro screen, leaderboard, camera, etc.), and how we wanted these activities to flow between one another.
+* We initially made use of both Figma and Balsamiq, but eventually settled on Figma, as it has many UI elements similar to what we will be using for the actual project, which will hopefully make the transition to coding the project easier.
+* As a group, we worked through formatting some of the activities on Figma, and then assigned certain activities to team members to be worked on before and during our next meeting.
+
+Out prototype can be viewed at: [Figma](https://www.figma.com/file/4jF4Hr3x3AoNmJbxAE9JUe/Project-Part-2?node-id=0%3A1).
