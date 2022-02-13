@@ -24,3 +24,8 @@ Takeaways:
 * Although our meeting was productive overall as a work session, we did note that extremely long meetings tend to be very tiring as well, so we decided to have shorter meetings whenever possible.
 
 Out prototype can be viewed at: [Figma](https://www.figma.com/file/4jF4Hr3x3AoNmJbxAE9JUe/Project-Part-2?node-id=0%3A1).
+
+###### Related Issues
+* [#35](/CMPUT301W22T07/COLLECTQR/issues/35)
+* [#34](/CMPUT301W22T07/COLLECTQR/issues/34)
+* [#8](/CMPUT301W22T07/COLLECTQR/issues/35)
