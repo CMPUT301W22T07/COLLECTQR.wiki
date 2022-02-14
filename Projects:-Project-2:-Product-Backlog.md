@@ -10,4 +10,6 @@ Our team is using github issues, projects, and milestones for creating and loggi
 
 [Github Milestones](https://github.com/CMPUT301W22T07/COLLECTQR/milestones)
 
+[Table of Github Issues](./Resources%3A-User-Stories-to-GH-Issues)
+
 ***
