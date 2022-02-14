@@ -26,12 +26,12 @@ For the duration of this project's submission, an interactive demo is available:
 [**Figma (click here)**](https://www.figma.com/proto/4jF4Hr3x3AoNmJbxAE9JUe/Project-Part-2?node-id=262%3A10807&starting-point-node-id=262%3A10807&show-proto-sidebar=1). 
 The side panel contains both flows for an administrator and general user.
 
-[Voice-guided Video](https://user-images.githubusercontent.com/60711465/153954206-0d12c310-08b1-419a-9164-0a05ae30cea5.mp4)
+[Voice-guided Video (MP4)](https://user-images.githubusercontent.com/60711465/153954206-0d12c310-08b1-419a-9164-0a05ae30cea5.mp4)
 
 [![Voice-guided video thumbnail](https://user-images.githubusercontent.com/60711465/153954578-3da0434c-cc2b-4ae9-aa09-ad57809c85e9.png)](https://user-images.githubusercontent.com/60711465/153954206-0d12c310-08b1-419a-9164-0a05ae30cea5.mp4)
 
 ##### Annotated Frames (PDF)
-[CMPUT301W22T07-P2-HighResWireFramespdf.pdf](https://github.com/CMPUT301W22T07/COLLECTQR/files/8063322/CMPUT301W22T07-P2-HighResWireFramespdf.pdf)
+[COLLECTQR Frames (PDF)](https://github.com/CMPUT301W22T07/COLLECTQR/files/8063322/CMPUT301W22T07-P2-HighResWireFramespdf.pdf)
 
 [![image](https://user-images.githubusercontent.com/60711465/153931584-4a56d7ca-28a7-4126-b0b4-354397b9b869.png)](https://github.com/CMPUT301W22T07/COLLECTQR/files/8063322/CMPUT301W22T07-P2-HighResWireFramespdf.pdf)
 
