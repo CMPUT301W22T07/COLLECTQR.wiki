@@ -6,6 +6,7 @@
     * [Feb 12](./Meeting-Minutes%3A-Feb-12)
   * [Projects](./Projects)
     * [Project 2](./Projects%3A-Project-2)
+      * [Product Backlog](./Projects%3A-Project-2%3A-Product-Backlog)
       * [CRC Cards](./Projects%3A-Project-2%3A-CRC-Cards)
       * [Wireframes](./Projects%3A-Project-2%3A-Wireframes)
   * [Resources](./Resources)
