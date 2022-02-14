@@ -41,13 +41,13 @@ The side panel contains both flows for an administrator and general user.
 
 **Click on the images to view the images at their full size.** Alternatively, navigate to the image's link using your system's context menu (long press, right+click).
 
-Without flow diagramming:
+Without flow diagramming (**click to view full size**):
 
 [![highres_scrot](https://user-images.githubusercontent.com/60711465/153933984-52acfa74-9a52-4ea0-8dc0-b353bc692ec5.png)](https://user-images.githubusercontent.com/60711465/153933984-52acfa74-9a52-4ea0-8dc0-b353bc692ec5.png)
 
-With flow diagramming:
+With flow diagramming (**click to view full size**):
 
 [![highres_scrot_flow](https://user-images.githubusercontent.com/60711465/153934109-ae4788bc-a8d7-4c84-a153-7312eaa624a9.png)](https://user-images.githubusercontent.com/60711465/153934109-ae4788bc-a8d7-4c84-a153-7312eaa624a9.png)
 
-Administrator/Owner views:
+Administrator/Owner views (**click to view full size**):
 [![admin_scrot](https://user-images.githubusercontent.com/60711465/153934466-36bceea5-03a4-4510-9ec3-76fe6dcdd031.png)](https://user-images.githubusercontent.com/60711465/153934466-36bceea5-03a4-4510-9ec3-76fe6dcdd031.png)
