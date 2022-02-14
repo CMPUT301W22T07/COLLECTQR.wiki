@@ -13,6 +13,5 @@ Welcome to the COLLECTQR wiki!
 | Sachith | sachith |
 
 
-***
-### Project Page
-[Projects](https://github.com/CMPUT301W22T07/COLLECTQR/wiki/Projects)
+## Project Page
+>[Project Page Link](https://github.com/CMPUT301W22T07/COLLECTQR/wiki/Projects)
