@@ -14,5 +14,5 @@ Welcome to the COLLECTQR wiki!
 
 
 ***
-
-[Project Part 2 -- Preparation](https://github.com/CMPUT301W22T07/COLLECTQR/wiki/Projects%3A-Project-2)
+### Project Page
+[Projects](https://github.com/CMPUT301W22T07/COLLECTQR/wiki/Projects)
