@@ -26,9 +26,11 @@ For the duration of this project's submission, an interactive demo is available:
 [**Figma (click here)**](https://www.figma.com/proto/4jF4Hr3x3AoNmJbxAE9JUe/Project-Part-2?node-id=262%3A10807&starting-point-node-id=262%3A10807&show-proto-sidebar=1). 
 The side panel contains both flows for an administrator and general user.
 
-[Voice-guided Video (MP4)](https://user-images.githubusercontent.com/60711465/153954206-0d12c310-08b1-419a-9164-0a05ae30cea5.mp4)
+[Voice-guided Video (MP4)](https://user-images.githubusercontent.com/60711465/153958139-2c4b8cad-9358-443f-9581-fdd6af9cddd5.mp4)
 
-[![Voice-guided video thumbnail](https://user-images.githubusercontent.com/60711465/153954578-3da0434c-cc2b-4ae9-aa09-ad57809c85e9.png)](https://user-images.githubusercontent.com/60711465/153954206-0d12c310-08b1-419a-9164-0a05ae30cea5.mp4)
+[Silent - User flow (MP4)](https://user-images.githubusercontent.com/60711465/153958716-a2eb08b2-621b-4478-aebc-8739d1a06673.mp4)
+
+[Silent - Admin flow (MP4)](https://user-images.githubusercontent.com/60711465/153958819-ba48246b-281a-4190-9bb6-1da76a4b5694.mp4)
 
 ##### Annotated Frames (PDF)
 [COLLECTQR Frames (PDF)](https://github.com/CMPUT301W22T07/COLLECTQR/files/8063322/CMPUT301W22T07-P2-HighResWireFramespdf.pdf)
