@@ -17,7 +17,7 @@ Goals:
 - [x] Discuss any last concerns/changes to the UI design
 
 Discussion:
-* As a team we went through the entire project on Figma, and finalized activities that needed touchups, such as the leaderboard, user profile, and setting page. We then also ensured that all activities were properly linked together to create a working demo making use of Figma's prototyping tool.
+* As a team we went through the entire project on Figma, and finalized activities that needed touchups, such as the leaderboard, user profile, and setting page. We then also ensured that all activities were properly linked together to create a working demo using Figma's prototyping tool.
 * We also set up the GitHub to be ready for submission, so that we could easily add and integrate submission files into our wiki.
 * Lastly, we set up a google doc to outline a script for the submission video, to be done by Sachith, in order to help with the video's flow, and to make sure it covers all the project requirements.
 
