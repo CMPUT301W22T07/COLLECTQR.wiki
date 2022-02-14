@@ -10,7 +10,7 @@ Participants:
 - Sachith
 - Ali Rafiei 
 
-Time: 
+Time: 4 hours, 50 minutes
 
 Goals:
 - [x] Finish up the UI and prepare for submission
