@@ -12,8 +12,8 @@ All kits used were licensed uder CC BY 4.0
 - [Material 2 Design Kit by Material Design](https://www.figma.com/community/file/778763161265841481)
 - [Mobile Wireframe UI Kit by アンドリュー (Andrew)](https://www.figma.com/community/file/900479694578549256)
 
-#### First Drafts
-Prior drafts were immediately deprecated: the following was the one that was actioned made by Daryna in conjuction with Patrick and Sachith.
+#### First Draft
+Prior drafts were immediately deprecated: the following was the one that was actioned made by Daryna in conjuction with Patrick and Sachith. This was iterated on to deliver the [wireframes](#Wireframes).
 ![Balsamiq-Draft](https://user-images.githubusercontent.com/91050070/153735163-41effaa3-4719-426b-a592-0101f82a51f2.png)
 
 #### Wireframes
