@@ -9,3 +9,5 @@ Our team is using github issues, projects, and milestones for creating and loggi
 [Github Projects](https://github.com/CMPUT301W22T07/COLLECTQR/projects)
 
 [Github Milestones](https://github.com/CMPUT301W22T07/COLLECTQR/milestones)
+
+***
