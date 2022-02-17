@@ -5,7 +5,7 @@
     * [Feb 11](./Meeting-Minutes%3A-Feb-11)
     * [Feb 12](./Meeting-Minutes%3A-Feb-12)
     * [Feb 13](./Meeting-Minutes%3A-Feb-13)
-    * [Feb 13](./Meeting-Minutes%3A-Feb-16)
+    * [Feb 16](./Meeting-Minutes%3A-Feb-16)
   * [Projects](./Projects)
     * [Project 2](./Projects%3A-Project-2)
       * [CRC Cards](./Projects%3A-Project-2%3A-CRC-Cards)
