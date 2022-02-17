@@ -13,5 +13,8 @@ Welcome to the COLLECTQR wiki!
 | Sachith | sachith |
 
 
+## Meeting Minutes
+>[Meeting Minutes](./Meeting-Minutes)
+
 ## Project Page
 >[Project Page Link](https://github.com/CMPUT301W22T07/COLLECTQR/wiki/Projects)
