@@ -16,6 +16,7 @@ Goals:
 
 Discussion:
 Part 3 - Dividing Tasks (tentative, open to change):
+
 Leaderboard - Blaise
 
 User - Casper
