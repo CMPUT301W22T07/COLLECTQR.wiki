@@ -15,7 +15,7 @@ Goals:
 - [x] Distribute user stories to meet halfway point for Project part 3
 
 Discussion:
-Part 3 - Dividing Tasks (tentative, open to change):
+### Part 3 - Dividing Tasks (tentative, open to change):
 
 Leaderboard - Blaise
 
