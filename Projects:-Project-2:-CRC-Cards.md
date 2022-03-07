@@ -12,7 +12,7 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 
 [CRC Cards.pdf](https://github.com/CMPUT301W22T07/COLLECTQR/files/8196535/CRC.Cards.pdf)
 
-[CRC.Export.txt](https://github.com/CMPUT301W22T07/COLLECTQR/files/8196537/CRC.Export.txt)
+[CRC Export.txt](https://github.com/CMPUT301W22T07/COLLECTQR/files/8196560/CRC.Export.txt)
 
 
 ***
