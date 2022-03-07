@@ -10,17 +10,20 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 
 ### Files:
 
-[CRC Cards.pdf](https://github.com/CMPUT301W22T07/COLLECTQR/files/8093827/CRC.Cards.pdf)
 
-[CRC Export.txt](https://github.com/CMPUT301W22T07/COLLECTQR/files/8093828/CRC.Export.txt)
+[CRC Cards.pdf](https://github.com/CMPUT301W22T07/COLLECTQR/files/8196500/CRC.Cards.pdf)
+
+[CRC.Export.txt](https://github.com/CMPUT301W22T07/COLLECTQR/files/8196502/CRC.Export.txt)
+
 
 ***
 ### CRC Cards:
 
-![CRC Cards-1](https://user-images.githubusercontent.com/62722912/154610190-d516b9af-ba97-4f48-9b6c-7c6a5c8e3f10.png)
-![CRC Cards-2](https://user-images.githubusercontent.com/62722912/154610195-3fd896fb-96d2-40ce-b854-a623e8fbcedc.png)
-![CRC Cards-3](https://user-images.githubusercontent.com/62722912/154610200-b289a25a-9e88-46e3-93be-bb930be27022.png)
-![CRC Cards-4](https://user-images.githubusercontent.com/62722912/154610202-ec487c37-a79f-4d76-bbfe-2e5ef3c835e2.png)
-![CRC Cards-5](https://user-images.githubusercontent.com/62722912/154610204-667b985e-e929-414c-8eba-df7d072d4852.png)
-![CRC Cards-6](https://user-images.githubusercontent.com/62722912/154610207-f61a42bf-2259-42d1-b2a7-a1b19c082d02.png)
+
+![CRC Cards-1](https://user-images.githubusercontent.com/62722912/157005740-8bd45871-3f16-4fe3-b843-5f4248d5457e.png)
+![CRC Cards-2](https://user-images.githubusercontent.com/62722912/157005748-a39850d9-47e9-4ec0-a7f1-98e7715cba1e.png)
+![CRC Cards-3](https://user-images.githubusercontent.com/62722912/157005750-9605190e-6f1b-442a-8927-e32175c099b1.png)
+![CRC Cards-4](https://user-images.githubusercontent.com/62722912/157005756-714f93f2-4a3a-4c0b-a171-85fd19d1f9e1.png)
+![CRC Cards-5](https://user-images.githubusercontent.com/62722912/157005757-89c41bbf-e6ab-47fa-9f50-1480e7e0789c.png)
+![CRC Cards-6](https://user-images.githubusercontent.com/62722912/157005758-162cc611-a3f4-4490-9964-0ba7306cfb9b.png)
 
