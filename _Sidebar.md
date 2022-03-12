@@ -12,6 +12,7 @@
       * [Product Backlog](./Projects%3A-Project-2%3A-Product-Backlog)
       * [Wireframes](./Projects%3A-Project-2%3A-Wireframes)
     * [Project 3](./Projects%3A-Project-3)
+      * [UML](./Projects%3A-Project-3%3A-UML)
   * [Resources](./Resources)
     * [User Stories to GH Issues](./Resources%3A-User-Stories-to-GH-Issues)
 
