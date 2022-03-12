@@ -19,6 +19,3 @@ Welcome to the COLLECTQR wiki!
 ## Project Page
 >[Project Page Link](./Projects)
 
-## UML
-![UML class](https://user-images.githubusercontent.com/62722912/157779699-72180b20-a2fd-4234-845c-86e47dd50344.png)
-
