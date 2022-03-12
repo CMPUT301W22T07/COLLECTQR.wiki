@@ -11,6 +11,7 @@ Participants:
 - Ali Rafiei 
 
 Time: 2 hours
+
 Goals:
 - [x] Complete UML in order to get feedback from our TA on Thursday
 
