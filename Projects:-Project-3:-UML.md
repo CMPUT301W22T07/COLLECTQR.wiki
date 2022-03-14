@@ -4,6 +4,8 @@ Green denotes the Controller package
 
 Blue denotes the Model package
 
+> The UML represents these packages respectively in that order 
+
 
 
 
