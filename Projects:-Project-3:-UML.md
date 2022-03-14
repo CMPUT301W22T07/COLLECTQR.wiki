@@ -1,8 +1,11 @@
-Red denotes the UI package
+### UML
 
-Green denotes the Controller package
+`Red denotes the UI package`
 
-Blue denotes the Model package
+`Green denotes the Controller package`
+
+`Blue denotes the Model package`
+
 
 > The UML represents these packages respectively in that order 
 
