@@ -10,8 +10,9 @@
 > The UML represents these packages respectively in that order (UI at the top, Controller in the middle, Model at the bottom)
 
 
-![UMLclass](https://user-images.githubusercontent.com/91050070/158917432-e9bfbac3-d436-402d-9047-4718682910e4.png)
 
+
+![UMLclass](https://user-images.githubusercontent.com/91050070/158917516-f205c0b9-e01e-42e1-9fd6-0c36aa47032d.png)
 
 
 
