@@ -12,7 +12,8 @@
 
 
 
-![UMLclass](https://user-images.githubusercontent.com/91050070/158917516-f205c0b9-e01e-42e1-9fd6-0c36aa47032d.png)
+![UML](https://user-images.githubusercontent.com/62722912/158921154-a4c09691-caae-472d-a144-61ea9a0f8f85.png)
+
 
 
 
