@@ -8,7 +8,6 @@ Welcome to the COLLECTQR wiki!
 | Ali Rafiei | rafiei |
 | Blaise Holloway | bhollowa |
 | Daryna Chernyavska | daryna |
-| Casper Nguyen | hoangtru |
 | Patrick Zijlstra | pzijlstr |
 | Sachith | sachith |
 
