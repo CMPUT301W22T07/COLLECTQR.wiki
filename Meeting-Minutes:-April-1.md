@@ -15,7 +15,7 @@ Participants:
 - [x] Assign final user issues to the group
 - [x] Discuss issues and problems with user stories and how to fix them
 
-## Assigned:
+## Assigned Tasks:
 - [x] Blaise - leader board UI functionality, uploading of leader board to database
 - [x] Daryna - implement search function, deletion of qr code from account, fragments for qr code and user
 - [x] Sachith - maps and qrcode implementation
