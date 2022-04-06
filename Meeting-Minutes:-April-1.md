@@ -25,4 +25,6 @@ Participants:
 
 ## Discussion:
 
-We discussed how everyone was progressing in their assigned categories. There are a few hiccups with implementing the map features for QR codes display. The general concern is the user stories that need to be completed and how we can add the functionality to our app. 
+We discussed how everyone was progressing in their assigned categories. There are a few hiccups with implementing the map features for QR codes display. The general concern is the user stories that need to be completed and how we can add the functionality to our app.
+
+After discussing the issues, and what needs to be completed, we used the remaining time as a group work session, in order to more efficiently resolve larger issues, as well as be able to progress as a team, which we found to be quite successful and efficient.
